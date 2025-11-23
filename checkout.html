@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra | Zé Adriano Café</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+                <h1>Finalizar Compra</h1>
+        </div>
+    </header>
+
+    <main class="checkout-container">
+ 
+
+        <div class="checkout-grid">
+            
+            <section class="resumo-pedido">
+                <h2>Seu Pedido</h2>
+                <div id="itens-carrinho">
+                    <p>Carregando itens...</p>
+                </div>
+                
+                <div class="total">
+                    <p>Subtotal: <span id="subtotal">R$ 0,00</span></p>
+                    <p>Frete: <span id="frete">R$ 0,00</span></p>
+                    <h3>Total Geral: <span id="total-geral">R$ 0,00</span></h3>
+                </div>
+            </section>
+
+            <section class="formulario-checkout">
+                <form id="form-checkout">
+                    
+                    <fieldset class="dados-entrega">
+                        <legend>1. Dados de Entrega</legend>
+                        <input type="text" id="nome" placeholder="Nome Completo" required>
+                        <input type="email" id="email" placeholder="E-mail" required>
+                        <input type="tel" id="telefone" placeholder="Telefone (DDD + Número)">
+                        
+                        <div class="campo-linha">
+                            <input type="text" id="cep" placeholder="CEP" required>
+                            <input type="text" id="endereco" placeholder="Endereço (Rua e Número)" required>
+                        </div>
+                        
+                        <div class="campo-linha">
+                            <input type="text" id="bairro" placeholder="Bairro" required>
+                            <input type="text" id="cidade" placeholder="Cidade" required>
+                            <input type="text" id="estado" placeholder="Estado (Ex: SP)" required>
+                        </div>
+                    </fieldset>
+                    
+                    <fieldset class="forma-pagamento">
+                        <legend>2. Forma de Pagamento</legend>
+                        <div class="opcoes-pagamento">
+                            <label><input type="radio" name="pagamento" value="cartao" required> Cartão de Crédito/Débito</label>
+                            <label><input type="radio" name="pagamento" value="pix"> Pix</label>
+                          
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="btn-cta finalizar-btn">Finalizar e Pagar</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Zé Adriano Café.</p>
+    </footer>
+
+    <script src="checkout.js"></script> 
+</body>
+</html>

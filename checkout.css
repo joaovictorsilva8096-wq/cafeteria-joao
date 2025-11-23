@@ -1,0 +1,159 @@
+/* ------------------ REFINAMENTO DE CHECKOUT ------------------ */
+
+.checkout-container {
+    max-width: 1100px; /* Mais largura */
+    margin: 50px auto;
+    padding: 20px 10px;
+    text-align: left;
+}
+
+h1 {
+    font-family: 'Times New Roman', Georgia, serif;
+    font-size: 3.8em;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+color: #ccc;
+    text-align: center;
+}
+
+/* Layout em Grid para as duas colunas */
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr; /* Resumo um pouco menor que o formulário */
+    gap: 40px;
+}
+
+.resumo-pedido, .formulario-checkout {
+    /* Estilo de Cartão Elegante */
+    background: white;
+    padding: 45px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    height: fit-content; /* Se ajusta ao conteúdo */
+}
+
+/* ------------------ RESUMO DO PEDIDO ------------------ */
+
+.resumo-pedido h2 {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 4px double var(--accent-color); /* Linha dupla elegante */
+}
+
+.item-resumo {
+    padding: 18px 0;
+    border-bottom: 1px solid #eee; 
+    font-size: 1.1em;
+    font-family: Arial, sans-serif;
+}
+
+.item-resumo span:last-child {
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+/* Totais */
+.total {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #ccc;
+}
+
+.total p {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+}
+
+.total h3 {
+    font-size: 2.2em;
+    color: var(--primary-color);
+    font-weight: 900;
+    margin-top: 15px;
+}
+
+/* ------------------ FORMULÁRIO COM FIELDSET ------------------ */
+
+.formulario-checkout fieldset {
+    border: none;
+    padding: 0;
+    margin-bottom: 40px;
+}
+
+.formulario-checkout legend {
+    font-family: 'Georgia', serif;
+    font-size: 1.6em;
+    font-weight: bold;
+    color: var(--secondary-color);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+}
+
+.formulario-checkout input:not([type="radio"]) {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: #fcfcfc;
+    transition: all 0.2s;
+}
+
+.formulario-checkout input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(111, 78, 55, 0.1);
+}
+
+/* Campos em linha (CEP, Cidade, etc.) */
+.campo-linha {
+    display: flex;
+    gap: 15px;
+}
+.campo-linha input {
+    flex: 1;
+    margin-bottom: 20px;
+}
+.campo-linha input:nth-child(2) {
+    flex: 3; /* Exemplo: endereço maior */
+}
+
+/* Opções de Pagamento */
+.opcoes-pagamento {
+    padding: 15px 0;
+    margin-top: 10px;
+}
+.opcoes-pagamento label {
+    font-size: 1.1em;
+    display: block;
+    padding: 8px 0;
+    font-weight: normal;
+}
+
+.finalizar-btn {
+    width: 100%;
+    margin-top: 50px;
+    padding: 20px; 
+    font-size: 1.3em;
+    letter-spacing: 2px;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 900px) {
+    .checkout-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .campo-linha {
+        flex-direction: column;
+        gap: 0;
+    }
+    .campo-linha input:nth-child(2) {
+        flex: initial;
+    }
+}

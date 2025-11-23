@@ -1,0 +1,160 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif; 
+    line-height: 1.6;
+    background-color: #e6dfd5e3; /* Cor de fundo suave (off-white) */
+    color: #333;
+}
+
+/* Cores Principais */
+:root {
+    --primary-color: #301802de; /* Marrom Café Escuro */
+    --secondary-color: #a0471e; /* Marrom Mais Claro */
+    --accent-color: #63340e; /* Dourado/Amarelo para destaque */
+    --text-color: #2c1505;
+}
+
+/* ------------------ SEÇÕES GERAIS ------------------ */
+
+header {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    height: 80px; /* Altura do container da logo */
+}
+
+.logo img {
+    border-radius: 35px;
+    max-height: 100%;
+    width: auto; 
+    display: block;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: var(--secondary-color);
+    border-radius: 5px;
+}
+
+section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+}
+
+.btn-cta, .btn-add, .finalizar-btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: rgba(65, 37, 7, 0.959);
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-cta:hover, .btn-add:hover, .finalizar-btn:hover {
+    background-color: #88430bf3;
+    transform: translateY(-2px);
+}
+
+footer {
+    background: var(--text-color);
+    color: white;
+    padding: 20px 5%;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+/* ------------------ INDEX.HTML (PÁGINA INICIAL) ------------------ */
+
+.hero {
+    background: url('img/classificacao-do-cafe.webp') no-repeat center center/cover; 
+    height: 80vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.hero-content h1 {
+    font-size: 4em;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.produto-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.produto-card img {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.preco {
+    display: block;
+    font-size: 1.5em;
+  color: whitesmoke;
+    font-weight: bold;
+    margin: 10px 0;
+}
